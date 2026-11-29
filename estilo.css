@@ -1,76 +1,267 @@
- body {
-  margin: auto;
-  width: 800px;
-  padding: 0 10px;
+* {
+    box-sizing: border-box;
 }
 
-p {
-  font-family: "Press Start 2P", system-ui;
-  font-weight: 400;
-  font-style: normal;
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111322;
+    color: #eeeeff;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #191b31;
+    border-bottom: 3px solid #8d65ff;
+    padding: 22px 5%;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+header p {
+    margin: 5px 0 0;
+    color: #b9b9d3;
+}
+
+body > nav {
+    background-color: #242640;
+    padding: 12px 5%;
+    border-bottom: 1px solid #414365;
+}
+
+body > nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+body > nav li {
+    display: inline-block;
+    margin: 5px 16px;
+}
+
+body > nav a {
+    color: #eeeeff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 2px;
+}
+
+body > nav a:hover {
+    color: #c5aaff;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+main {
+    width: 90%;
+    max-width: 1120px;
+    margin: 28px auto;
+    min-height: 60vh;
+}
+
+main > nav {
+    color: #a9a9c4;
+    font-size: 14px;
+    margin-bottom: 22px;
+    padding: 0;
+    background: none;
+    border: none;
+}
+
+main > nav a {
+    color: #c4a9ff;
+    text-decoration: none;
+}
+
+main > nav a:hover {
+    text-decoration: underline;
 }
 
 h2 {
-  text-align: center;
-  color: black;
+    font-size: 25px;
+    border-bottom: 2px solid #8d65ff;
+    padding-bottom: 9px;
+    margin-top: 28px;
 }
 
-ol {
-  padding: 0%;
-  text-align: center;
-  list-style: none;
+h3 {
+    color: #d7c9ff;
 }
 
-li {
-  display: inline-block;
-  width: 19%;
-  text-align: center;
-  color: white;
-  padding-top: 10px;
-  padding-bottom: 10px;
-  margin-bottom: 5px;
-}
- 
-li#j1  { background-color: red; }
-li#j2  { background-color: green; }
-li#j3  { background-color: blue; }
-li#j4  { background-color: blueviolet; }
-li#j5  { background-color: orange; }
-li#j6  { background-color: brown; }
-li#j7  { background-color: teal; }
-li#j8  { background-color: black; }
-li#j9  { background-color: darkgoldenrod; }
-li#j10 { background-color: gray; }
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
- 
-li a:hover {
-  text-decoration: underline;
+p {
+    color: #d4d4e6;
 }
 
-div.juego {
-  text-align: center;
-  background-color: white;
-  border: solid 2px black;
-  padding: 10px;
-  margin-bottom: 20px;
+main > section:first-of-type {
+    background-color: #282b4b;
+    border: 1px solid #5b4a86;
+    padding: 30px;
+    margin-bottom: 28px;
 }
- 
-div.juego img {
-  width: 200px;
-  padding: 20px;
-  border: solid 5px;
+
+main > section:first-of-type h2 {
+    border: none;
+    margin: 0 0 10px;
+    font-size: 34px;
 }
- 
-p.datos {
-  text-align: center;
-  font-weight: bold;
+
+main > section:first-of-type p {
+    max-width: 760px;
 }
- 
-a.volver {
-  color: blue;
-  text-decoration: underline;
+
+main > section {
+    margin-bottom: 28px;
+}
+
+main > section > ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+main > section > ul > li {
+    background-color: #1d2038;
+    border: 1px solid #383b5d;
+    padding: 15px;
+}
+
+main > section > ul > li:hover {
+    border-color: #a58aff;
+    background-color: #262945;
+}
+
+main > section > ul img {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: contain;
+    background-color: #10111d;
+}
+
+main > section > ul h3 {
+    margin: 10px 0 4px;
+}
+
+main a {
+    color: #c7b3ff;
+}
+
+main > section > ul a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main > section > ul a:hover {
+    text-decoration: underline;
+}
+
+main > article {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+}
+
+main > article figure {
+    margin: 0;
+    background-color: #1d2038;
+    border: 1px solid #383b5d;
+    padding: 12px;
+}
+
+main > article figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+main > article figure figcaption {
+    color: #aaaac5;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+main > article section {
+    min-width: 0;
+}
+
+main > article section h2:first-child {
+    margin-top: 0;
+}
+
+main > ol {
+    padding: 0 0 0 28px;
+}
+
+main > ol > li {
+    padding: 9px 10px;
+    border-bottom: 1px solid #383b5d;
+    color: #d4d4e6;
+}
+
+main > ol > li a {
+    text-decoration: none;
+}
+
+main > ol > li a:hover {
+    text-decoration: underline;
+}
+
+main > p > a, main > section > p > a {
+    display: inline-block;
+    background-color: #8d65ff;
+    color: white;
+    text-decoration: none;
+    padding: 10px 17px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+main > p > a:hover, main > section > p > a:hover {
+    background-color: #a184ff;
+    text-decoration: underline;
+}
+
+main > section > ul:has(a[target="_blank"]) {
+    display: block;
+    list-style: none;
+    padding: 0;
+}
+
+main > section > ul:has(a[target="_blank"]) li {
+    margin-bottom: 12px;
+}
+
+
+/* Catálogo general de videojuegos */
+main > section > ol {
+    padding: 0 0 0 30px;
+    columns: 2;
+    column-gap: 35px;
+}
+
+main > section > ol > li {
+    padding: 6px 8px;
+    break-inside: avoid;
+    border-bottom: 1px solid #383b5d;
+}
+
+main > section > ol > li a {
+    color: #c7b3ff;
+    text-decoration: none;
+}
+
+main > section > ol > li a:hover {
+    color: #ffffff;
+    text-decoration: underline;
 }
